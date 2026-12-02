@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Charts | Student Technology Survey</title>
+    <title>Charts | Student Idioms Survey</title>
     <!-- This same stylesheet is used by all four pages. -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Student Technology Survey</h1>
+    <h1>Student IdiomsSurvey</h1>
     <p>CS 111 – Project 03 Demonstration</p>
     <!-- Keep this navigation menu on every page. -->
     <p>
@@ -20,13 +20,13 @@
     <hr>
 
     <h2>Survey Charts</h2>
-    <p>These three charts summarize the fictional survey results. The chart values are entered manually in the JavaScript code.</p>
+    <p>These three charts summarize the survey results.</p>
 
     <!-- Load the Chart.js library before creating any charts. -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-    <h3>Computer Platform</h3>
-    <p>Mac versus Windows: number of students.</p>
+    <h3>Student Scores by Percentage</h3>
+    <p>Number of students in each percentage range.</p>
 
     <canvas width="500" height="240" id="computerChart" role="img" aria-label="Mac versus Windows: number of students.">Mac versus Windows: number of students.</canvas>
 
@@ -46,7 +46,7 @@
                 // Use the width and height specified in the canvas tag.
                 responsive: false,
                 plugins: {
-                    title: { display: true, text: 'Primary Computer Platform' },
+                    title: { display: true, text: 'Percentage Scores on Quiz portion' },
                     legend: { display: false }
                 },
                 scales: { y: { beginAtZero: true, ticks: { precision: 0 }, title: { display: true, text: 'Number of Students' } } }
@@ -54,8 +54,8 @@
         });
     </script>
 
-    <h3>Phone Platform</h3>
-    <p>iPhone versus Android: number of students.</p>
+    <h3>Student Scores by Amount Correct</h3>
+    <p>Number of Students in each Score Range .</p>
 
     <canvas width="500" height="240" id="phoneChart" role="img" aria-label="iPhone versus Android: number of students.">iPhone versus Android: number of students.</canvas>
 
