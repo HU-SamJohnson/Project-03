@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Charts | Student Idioms Survey</title>
+    <title>Charts | HU Students Idioms Survey</title>
     <!-- This same stylesheet is used by all four pages. -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Student IdiomsSurvey</h1>
+    <h1>HU Students Idioms Survey</h1>
     <p>CS 111 – Project 03 Demonstration</p>
     <!-- Keep this navigation menu on every page. -->
     <p>
@@ -64,7 +64,7 @@
         new Chart(document.getElementById('phoneChart'), {
             type: 'pie',
             data: {
-                labels: ['0%', '20%', '40%', '60%', '80%', '100%'],
+                labels: ['0', '1', '2', '3', '4', '5'],
                 datasets: [{
                     label: 'Number of Students',
                     data: [0, 4, 2, 4, 11, 4],
@@ -75,7 +75,7 @@
                 // Use the width and height specified in the canvas tag.
                 responsive: false,
                 plugins: {
-                    title: { display: true, text: 'Primary Phone Platform' },
+                    title: { display: true, text: 'Number of people with each score' },
                     legend: { position: 'bottom' }
                 }
             }
@@ -112,6 +112,6 @@
     </script>
 
     <hr>
-    <p>Sample project using fictional data.</p>
+    <p>Real Project using some fictional data.</p>
 </body>
 </html>

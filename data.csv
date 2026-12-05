@@ -1,0 +1,46 @@
+ID,How old are you?,What Year are you at Huntington University?,"On a scale of 1 -  5, how often do you use Idioms? (1 being the least and 5 being the most)",Do you like to use Idioms,"Have you heard the phrase ""Up to Snuff""?","Question 1
+During the project meeting, Sarah spent twenty minutes discussing minor technical details instead of addressing the major budget deficit. Which idiom best describes Sarah's actions?","Question 2
+What is the true figurative meaning of the idiom 'to throw down the gauntlet'?
+","Question 3
+If a corporate strategy is described as 'a double-edged sword', what does the speaker imply?","Question 4
+The software developer realized that resolving a small layout bug would require rewriting the company's core database architecture. Which idiom best captures this situation?
+","Question 5
+What does the idiom 'to pull oneself up by one's bootstraps' mean in modern common usage?",Scores
+1,17,Freshman,5,Yes,Yes,D. Beating around the bush,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,5
+2,22,Junior,0,No,No,D. Beating around the bush,A. To abandon an arduous duty,A. It resolves two different problems at once.,C. Stealing someone's thunder,B. To recover quickly from a physical illness,1
+3,17,Freshman,3,Yes,Yes,C. Barking up the wrong tree,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+4,18,Freshman,2,No,No,D. Beating around the bush,B. To issue a formal challenge,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+5,18,Freshman,2,No,Yes,C. Barking up the wrong tree,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+6,21,Junior,3,Yes,No,D. Beating around the bush,D. To admit defeat in a contest,A. It resolves two different problems at once.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+7,18,Freshman,2,No,Yes,D. Beating around the bush,B. To issue a formal challenge,B. It requires two separate approvals to execute.,C. Stealing someone's thunder,A. To prepare rigorously for a military operation,1
+8,21,Junior,3,Yes,Yes,D. Beating around the bush,B. To issue a formal challenge,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+9,20,Junior,3,Yes,No,D. Beating around the bush,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,5
+10,19,Freshman,1,No,No,B. Burning the candle at both ends,D. To admit defeat in a contest,D. It creates conflict between two opposing teams.,A. Opening a can of worms,B. To recover quickly from a physical illness,2
+11,23,Senior,3,Yes,No,C. Barking up the wrong tree,B. To issue a formal challenge,D. It creates conflict between two opposing teams.,A. Opening a can of worms,C. To force oneself to comply with strict regulations,1
+12,20,Sophomore,3,Yes,No,D. Beating around the bush,A. To abandon an arduous duty,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+13,23,Senior,1,Yes,No,D. Beating around the bush,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,5
+14,19,Sophomore,3,Yes,Yes,D. Beating around the bush,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,5
+15,17,Freshman,5,Yes,No,D. Beating around the bush,B. To issue a formal challenge,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+16,19,Sophomore,5,Yes,No,C. Barking up the wrong tree,B. To issue a formal challenge,A. It resolves two different problems at once.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,2
+17,21,Junior,3,Yes,Yes,C. Barking up the wrong tree,B. To issue a formal challenge,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,3
+18,19,Sophomore,3,Yes,Yes,B. Burning the candle at both ends,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+19,19,Sophomore,4,Yes,Yes,C. Barking up the wrong tree,D. To admit defeat in a contest,D. It creates conflict between two opposing teams.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,3
+20,20,Sophomore,4,Yes,Yes,D. Beating around the bush,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,B. To recover quickly from a physical illness,4
+21,20,Sophomore,1,Yes,Yes,D. Beating around the bush,A. To abandon an arduous duty,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+22,20,Junior,3,Yes,Yes,D. Beating around the bush,A. To abandon an arduous duty,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,B. To recover quickly from a physical illness,3
+23,21,Junior,2,No,No,D. Beating around the bush,D. To admit defeat in a contest,C. It has both favorable and unfavorable consequences.,C. Stealing someone's thunder,B. To recover quickly from a physical illness,3
+24,18,Freshman,3,Yes,Yes,D. Beating around the bush,A. To abandon an arduous duty,C. It has both favorable and unfavorable consequences.,A. Opening a can of worms,D. To achieve success through one's own unaided efforts,4
+25,20,Junior,2,Yes,Yes,B. Burning the candle at both ends,B. To issue a formal challenge,B. It requires two separate approvals to execute.,A. Opening a can of worms,C. To force oneself to comply with strict regulations,1
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
